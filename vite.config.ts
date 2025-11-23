@@ -5,6 +5,7 @@ import { VitePWA } from 'vite-plugin-pwa';
 
 // https://vite.dev/config/
 export default defineConfig({
+  base: '/little_bamboo/', // <--- 必须修改为您的仓库名，前后都要有斜杠
   plugins: [
     youwareVitePlugin(), 
     react(),
